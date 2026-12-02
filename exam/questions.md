@@ -195,3 +195,20 @@
 1. Under what circumstances can a decision tree be considered a universal approximator? [5]
 
 1. Explain why replacing a feature $x_1$ with $\log x_1$ changes nothing for a trained decision tree, but changes the function learned by an MLP. [5]
+
+
+#### Questions@:, Lecture 10 Questions
+
+1. Explain the main differences between random forests and gradient-boosted decision trees. [5]
+
+1. Explain the intuition for second-order optimization using Newton's root-finding method or Taylor expansions. [10]
+
+1. For gradient-boosted decision trees: (a) write down the loss function that we optimize while constructing the $t^\mathrm{th}$ tree; (b) define $g_i$ and $h_i$; (c) derive the value $w_\mathcal{T}$ of the optimal prediction in a node $\mathcal{T}$; (d) write down the criterion used during node splitting; (e) explain how the loss formulation relates to Taylor's expansions. [20]
+
+1. List and explain three common techniques used in gradient boosting (beyond the basic algorithm) for preventing overfitting. [10]
+
+1. For binary classification with gradient boosted decision trees, write down how the prediction is computed and define the per-example loss function. [10]
+
+1. For a $K$-class classification, describe how to perform prediction with a gradient boosted decision tree trained for $T$ time steps (how the individual trees perform prediction and how are the $K \cdot T$ trees combined to produce the predicted categorical distribution). [10]
+
+1. What type of data are gradient boosted decision trees suitable for as opposed to multilayer perceptron? Explain the intuition why it is the case. [5]

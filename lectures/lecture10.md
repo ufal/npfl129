@@ -2,9 +2,13 @@
 #### Date: Dec 1, Dec 2
 #### Slides: https://ufal.mff.cuni.cz/~courses/npfl129/2526/slides/?10
 #### Reading: https://ufal.mff.cuni.cz/~courses/npfl129/2526/slides.pdf/npfl129-2526-10.pdf,PDF Slides
+<<<<<<< HEAD
 #### Video: https://lectures.ms.mff.cuni.cz/video/rec/npfl129/2627/npfl129-2627-09-czech.mp4, CS Lecture
 #### Lecture assignment: gradient_boosting
 #### Lecture assignment: human_activity_recognition
+=======
+#### Video: https://lectures.ms.mff.cuni.cz/video/rec/npfl129/2627/npfl129-2627-10-czech.mp4, CS Lecture
+>>>>>>> 325a9e2 (add lect 10 exam questions)
 #### Questions: #lecture_10_questions
 
 **Learning objectives.** After the lecture you should be able to
