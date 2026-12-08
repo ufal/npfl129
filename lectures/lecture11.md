@@ -2,6 +2,9 @@
 #### Date: Dec 8, Dec 9
 #### Slides: https://ufal.mff.cuni.cz/~courses/npfl129/2526/slides/?11
 #### Reading: https://ufal.mff.cuni.cz/~courses/npfl129/2526/slides.pdf/npfl129-2526-11.pdf, PDF Slides
+#### Lecture assignment: pca
+#### Lecture assignment: kmeans
+#### Lecture assignment: nli_competition
 #### Questions: #lecture_11_questions
 
 **Learning objectives.** After the lecture you should be able to
