@@ -664,7 +664,7 @@
         $bold(alpha)^* = argmax_(bold(alpha)) sum_i alpha_i - 1/2sum_(i,j)alpha_i alpha_j t_i t_j K(bold(x)_i, bold(x)_j)$
       ]
 
-      Inference: $y(bold(x)) = sum_i alpha_i t_i K(bold(x)_i, bold(x)_j) + b$
+      Inference: $y(bold(x)) = sum_i alpha_i t_i K(bold(x)_i, bold(x)) + b$
     ][
       Conditions:
       #set align(center)
@@ -676,7 +676,7 @@
   ]
 
   #item-by-item()[
-    - The kernels are cheaper to compute, than the actual polynomial mappings.
+    - The kernels are cheaper to compute than the actual polynomial mappings.
     - The RBF kernel is a function of distance. SVM with the RBF kernel can be viewed as an extended version of the k-nearest neighbors algorithm, selecting only the most significant samples and weights them by similarity.
     - The $alpha_i$ multipliers are given by the data. SVMs are considered to be non-parametric.
   ]
@@ -799,7 +799,7 @@
     $bold(w)^*,b^* = argmin_(bold(w), b) C sum_i cal(L)_text("hinge")(t_i, y(bold(x_i))) + 1/2||bold(w)||^2$
   ]
 
-  Which is analogous to an $L_2$ regularized loss we use for logistic regression:
+  Which is analogous to an $L_2$-regularized loss we use for logistic regression:
   #infobox()[
     #set align(center)
   $bold(w)^*,b^* = argmin_(bold(w), b) 1/N sum_i cal(L)_text("NLL")(t_i, y(bold(x)_i)) + 1/2||bold(w)||^2$
@@ -814,7 +814,7 @@
 ]
 
 #slide[
-  = MLP trained with hinge-loss
+  = MLP trained with hinge loss
   #align(center)[
     #image("figures/hinge_mlp_decision_boundary.pdf", height: 18em)
   ]
@@ -847,6 +847,6 @@
 )[
   After this lecture, you should be able to:
   - explain the soft-margin SVM dual derivation
-  - know that something called "Karush-Kuhn-Tucker" conditions exists for constraint optimization
+  - know that something called "Karush-Kuhn-Tucker" conditions exists for constrained optimization
   - be familiar with "kernels" and their advantages over feature maps
 ]
